@@ -367,6 +367,8 @@ export default {
       this.options = Object.assign(this.options, options)
       
       // 如果 file 是 File 对象，保存文件名用于显示
+      this.iframeFile = file
+
       if (file.name) {
         this.uploadFileName = file.name
         this.inputUrl = file.name
